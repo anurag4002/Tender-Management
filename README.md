@@ -22,7 +22,7 @@ The company maintains a list of **empaneled vendors**.
 Only empaneled vendors can bid, and each vendor can bid **only once** per tender.  
 The company then selects the **most suitable bid** and places the order.
 
-----------------------------
+-----------------------
 
 ## 👥 User Roles
 
