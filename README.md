@@ -56,7 +56,7 @@ The company then selects the **most suitable bid** and places the order.
 - JSP  
 - MySQL  
 
--------------------------------------------------
+------------------------------------
 
 ## 💻 Software & Tools Required
 - Java JDK 8+  
@@ -65,7 +65,7 @@ The company then selects the **most suitable bid** and places the order.
 - MySQL  
 - Tomcat v8.0  
 
----------------------------------------------------
+-------------------------------------
 
 ## 🗄️ Database Setup (MySQL)
 
